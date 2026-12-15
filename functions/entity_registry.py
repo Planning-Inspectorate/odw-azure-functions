@@ -44,6 +44,7 @@ _WAKE_SUBSCRIPTION_OVERRIDES = {
     "service-user": "odw-service-user-wake-sub",
     "applications-application-update": "applications-application-update-odw-wake-sub",
     "applications-crowndev-application": "applications-crowndev-application-odw-wake-sub",
+    "applications-s62a-application": "applications-s62a-application-odw-wake-sub",
 
     "applications-notify-email": "applications-notify-email-odw-wake-sub",
     "applications-representation": "applications-representation-odw-wake-sub",
@@ -65,7 +66,8 @@ _ODW_NAMESPACE_ENTITIES: frozenset[str] = frozenset({
     "applications-representation",
     "applications-crowndev-application",
     "plans-case",
-    "plans-event"
+    "plans-event",
+    "applications-s62a-application"
 })
 @dataclass(frozen=True)
 class EntitySpec:
