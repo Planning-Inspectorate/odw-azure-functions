@@ -100,6 +100,10 @@ global:
       topic: "applications-representation"
       subscription: "applications-representation-odw-sub"
     
+    applications-s62a-application:
+      topic: "applications-s62a-application"
+      subscription: "applications-s62a-application-odw-sub"
+    
     applications-crowndev-application:
       topic: "applications-crowndev-application"
       subscription: "applications-crowndev-application-odw-sub"
